@@ -1,4 +1,6 @@
-# MLCS Experiment 4 — Phishing URL Data Preparation and Feature Analysis
+# Phishing URL Feature Engineering & Analysis
+
+**MLCS Experiment 04** · Machine Learning for Cyber Security
 
 A defensive machine-learning lab experiment focused on preparing phishing URL data, comparing an original dataset with a generated noisy sample, inspecting data quality, and visualising feature importance and phishing subtypes.
 
